@@ -1,0 +1,17 @@
+douyin-downloader/
+config.yml
+last_input.txt
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.jsonl
+video_list.csv
+download_report.md
+Downloaded/
+DouyinVideos/
